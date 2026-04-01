@@ -2,7 +2,6 @@ import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 
 export function CapacityBar({ capacity }: { capacity: number }) {
-  // ✅ Changed: added a visual fill bar and colour coding
   const color = capacity >= 90 ? '#EF4444' : capacity >= 60 ? '#F59E0B' : '#22C55E';
 
   return (

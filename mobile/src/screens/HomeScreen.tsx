@@ -12,7 +12,6 @@ export default function HomeScreen() {
     fetchCapacity();
   }, []);
 
-  // ✅ Loading state
   if (loading) {
     return (
       <View style={styles.centered}>
@@ -26,10 +25,10 @@ export default function HomeScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>🏋️ Gym Capacity</Text>
 
-      {/* ✅ Error state */}
+      {/*  Error state */}
       {error && <Text style={styles.error}>{error}</Text>}
 
-      {/* ✅ Success state */}
+      {/*  Success state */}
       {booked && <Text style={styles.success}>✅ Slot booked successfully!</Text>}
 
       <CapacityBar capacity={capacity} />

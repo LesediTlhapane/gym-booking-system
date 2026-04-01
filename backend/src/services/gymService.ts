@@ -34,7 +34,6 @@ type Gym = {
     }
   }
   
-  // Test helper — resets gym state between unit tests
   export function resetGym(): void {
     const gym = gyms.get('1');
     if (gym) gym.booked = 0;
